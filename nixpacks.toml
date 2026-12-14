@@ -1,2 +1,2 @@
 [start]
-cmd="guicorn app:app"
+cmd="gunicorn app:app"
