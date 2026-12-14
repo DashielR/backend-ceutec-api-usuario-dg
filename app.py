@@ -5,13 +5,6 @@ from flask_cors import CORS
 
 app = Flask(__name__)
 CORS(app)
-#, resources={
-#    r"/*": {
-#        "origins": ["http://localhost:5500", "http://127.0.0.1:5500"],
-#        "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-#        "allow_headers": ["Content-Type", "Authorization"]
-#    }
-#})
 
 app.config['MYSQL_HOST'] = 'tokaido.proxy.rlwy.net'
 app.config['MYSQL_USER'] = 'root'
